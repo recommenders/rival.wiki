@@ -1,0 +1,1 @@
+See [example](https://github.com/recommenders/rival/blob/master/rival-examples/src/main/java/net/recommenders/rival/examples/movielens100k/CrossValidatedMahoutKNNRecommenderEvaluator.java)
