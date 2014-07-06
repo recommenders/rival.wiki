@@ -16,7 +16,7 @@ Have a look at the [Getting Started guide](GettingStarted) for more information 
 * [[RiVal Manual|Manual]]
 * [[Research using RiVal|Research]]
 
-If you use RiVal in published research, please cite our paper “[TODO](TODO)”.
+If you use RiVal in published research, please cite our paper “Comparative Recommender System Evaluation: Benchmarking Recommendation Frameworks” A. Said, A Bellogín. RecSys 2014.
 
 ## I want to contribute to RiVal
 First of all: Great! We love to get contributions from anyone using RiVal. There are a few ways you can help out:
