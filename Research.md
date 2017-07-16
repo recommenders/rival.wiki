@@ -3,6 +3,7 @@ RiVal was created as a research tool and has been used in the following scientif
 Do you use RiVal in your work? Let us know!
 
 ### List of research papers using RiVal
+* [A Deep Architecture for Content-based Recommendations Exploiting Recurrent Neural Networks](https://doi.org/10.1145/3079628.3079684). _A. Suglia, C. Greco, C. Musto, M. de Gemmis, P. Lops, G. Semeraro_. UMAP 2017
 * [Ask Me Any Rating: A Content-based Recommender System based on Recurrent Neural Networks](http://ceur-ws.org/Vol-1653/paper_11.pdf). _C. Musto, C. Greco, A. Suglia, G. Semeraro_. Italian Information Retrieval Workshop (2016)
 * [Empirical study of the behavior of several Recommender System methods on SAPO Videos](https://repositorio-aberto.up.pt/handle/10216/83519). _G. Oliveira_. MSc. Thesis (2015)
 * [Replicable Evaluation of Recommender Systems](http://dl.acm.org/citation.cfm?doid=2792841). _A. Said, A. Bellogín_. RecSys 2015.
