@@ -3,7 +3,7 @@ RiVal was created as a research tool and has been used in the following scientif
 Do you use RiVal in your work? Let us know!
 
 ### List of research papers using RiVal
-
+* [Combining ratings and item descriptions in recommendation systems using fuzzy fingerprints](https://doi.org/10.1109/FUZZ-IEEE.2017.8015604). _André Carvalho,  Pável Calado,  Joao Paulo Carvalho_. IEEE FUZZ. 2017
 * [Evaluating Decision-Aware Recommender Systems](https://doi.org/10.1145/3109859.3109888). _Rus M. Mesas and Alejandro Bellogín_. RecSys 2017
 * [Semantics-aware Recommender Systems exploiting Linked Open Data and graph-based features](https://doi.org/10.1016/j.knosys.2017.08.015). _Cataldo Musto, Pasquale Lops, Marco de Gemmis, Giovanni Semeraro_. Knowledge-Based Systems 136:1. 2017
 * [A Multi-criteria Recommender System Exploiting Aspect-based Sentiment Analysis of Users' Reviews](https://doi.org/10.1145/3109859.3109905). _Cataldo Musto, Marco de Gemmis, Giovanni Semeraro, and Pasquale Lops_. RecSys 2017 
